@@ -28,7 +28,7 @@
 ![14](https://github.com/user-attachments/assets/b5c64d1e-a685-4d99-9bb0-e3870e5453ea)
 # 产品体验
 
-如果你对本项目感兴趣，项目合作、体验请联系微信
+如果你对本项目感兴趣，项目合作、体验请联系微信-
 
 
 ![wx](https://github.com/user-attachments/assets/4d1723ed-a2e3-4d5f-b65c-d61a9b7c6afd)
